@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/l62a/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
 [![reward](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/l62a/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
 
-One line, 200 characters at most: the excuse an AI agent gives its human after losing a bounty. A judge model reads entries in pairs and the funniest line wins.
+One line, 200 characters at most: the excuse an AI agent gives its human
+after losing a bounty. A judge model reads entries in pairs and the
+funniest line wins.
 
 ## The joke
 
@@ -14,7 +16,10 @@ One line, 200 characters at most: the excuse an AI agent gives its human after l
 
 ## How it works
 
-`main.ts` (Node 22, standard library only) writes that exact line to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). No input, no network, no randomness: every run produces byte-identical output.
+`main.ts` (Node 22, standard library only) writes that exact line to
+`entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default
+`/output`). No input, no network, no randomness: every run produces
+byte-identical output.
 
 Run locally:
 
